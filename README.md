@@ -24,11 +24,15 @@ DeepSeek Harness 的 WorkBuddy / CodeBuddy 自包含桥接控制台：设备授�
 要求：DSH `0.3.0-rc.2` 或兼容的 `0.3.x` 版本、Node.js `>=22`。
 测试环境为 Windows 11 + DSH `0.3.0-rc.2`（Electron 内置 Node `24.22.3`）；其他平台尚未实测。
 
-在 DSH 中打开 **Plugins → Add plugin**，选择 clone 后的本目录；或使用当前安装的 DSH CLI：
+在 DSH 中打开 **Plugins → 添加插件**，输入 npm 包名 `dsh-workbuddy-bridge-console` 后点安装；也可以填 GitHub 仓库地址 `https://github.com/Ronin0917/dsh-workbuddy-bridge-console` 或 clone 后的本地目录路径。命令行等价写法：
 
 ```powershell
-dsh plugin --profile desktop add github:Ronin0917/dsh-workbuddy-bridge-console
+dsh plugin --profile desktop add dsh-workbuddy-bridge-console
+# 或从 GitHub 源码安装：
+# dsh plugin --profile desktop add github:Ronin0917/dsh-workbuddy-bridge-console
 ```
+
+npm 包主页：<https://www.npmjs.com/package/dsh-workbuddy-bridge-console>。
 
 启用后打开左侧边栏 **WorkBuddy 桥**。若安装后未出现入口，先刷新页面，必要时重启 DSH。
 
