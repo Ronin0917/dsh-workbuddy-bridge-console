@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="WorkBuddy bridge console overview with credits, accounts and quota bars">
+  <rect width="640" height="300" rx="18" fill="#f5f7fb"/>
+  <rect x="18" y="18" width="604" height="264" rx="12" fill="#fff" stroke="#dbe2ee"/>
+  <rect x="18" y="18" width="116" height="264" rx="12" fill="#edf2fb"/>
+  <circle cx="42" cy="48" r="10" fill="#4c8df6"/>
+  <rect x="60" y="42" width="54" height="9" rx="4" fill="#345b9b"/>
+  <g fill="#a9b8d2"><rect x="34" y="84" width="78" height="9" rx="4"/><rect x="34" y="112" width="66" height="9" rx="4"/><rect x="34" y="140" width="74" height="9" rx="4"/><rect x="34" y="168" width="58" height="9" rx="4"/></g>
+  <rect x="154" y="40" width="176" height="16" rx="8" fill="#243b63"/>
+  <rect x="154" y="65" width="230" height="8" rx="4" fill="#bdc9db"/>
+  <g><rect x="154" y="96" width="136" height="70" rx="10" fill="#eef4ff"/><rect x="306" y="96" width="136" height="70" rx="10" fill="#eef4ff"/><rect x="458" y="96" width="136" height="70" rx="10" fill="#eef4ff"/></g>
+  <g fill="#4c8df6"><rect x="170" y="115" width="55" height="12" rx="6"/><rect x="322" y="115" width="70" height="12" rx="6"/><rect x="474" y="115" width="62" height="12" rx="6"/></g>
+  <g fill="#bdc9db"><rect x="170" y="139" width="92" height="8" rx="4"/><rect x="322" y="139" width="78" height="8" rx="4"/><rect x="474" y="139" width="84" height="8" rx="4"/></g>
+  <rect x="154" y="188" width="440" height="74" rx="10" fill="#f7f9fd" stroke="#e1e7f1"/>
+  <rect x="174" y="210" width="82" height="9" rx="4" fill="#55739f"/>
+  <rect x="174" y="233" width="388" height="8" rx="4" fill="#e0e7f1"/><rect x="174" y="233" width="118" height="8" rx="4" fill="#4c8df6"/>
+  <circle cx="566" cy="214" r="6" fill="#35a46f"/>
+</svg>

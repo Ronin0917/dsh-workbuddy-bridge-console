@@ -1,0 +1,6 @@
+# WorkBuddy 桥接控制台 —— 插件的 patch。
+#
+# 不需要在 profile 的 cordis.patch.yml 里再写任何东西：装包即生效。
+- insert:
+    - id: workbuddy-bridge-console
+      name: dsh-workbuddy-bridge-console

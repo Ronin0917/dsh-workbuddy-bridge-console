@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "WorkBuddy bridge console",
+    "description": "Sign in to your WorkBuddy accounts, pick live catalog models, configure DSH providers automatically and run the bundled authenticated local bridge. Five tabs: Overview, Accounts, Bill, Models and Settings. Includes quota bars, check-in, balance refresh and credit bills.",
+    "detail": "docs/DETAIL.md"
+  }
+}

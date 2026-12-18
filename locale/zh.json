@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "WorkBuddy 桥接控制台",
+    "description": "登录 WorkBuddy 多账号、勾选实时目录模型，自动配置 DSH provider 并启动带鉴权的内置本地桥。五个页签：概览、账号、账单、模型、设置。包含每日限额条、一键签到、余额查询和积分账单。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
